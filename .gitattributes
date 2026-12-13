@@ -1,0 +1,3 @@
+*.bkp -diff linguist-generated
+*.inp linguist-language=Text
+*.csv linguist-generated

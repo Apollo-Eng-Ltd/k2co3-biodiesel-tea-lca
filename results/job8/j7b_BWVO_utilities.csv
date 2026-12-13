@@ -1,0 +1,35 @@
+item,kW,utility
+"R-101 jacket (sensible heat, calc.)",5.115,steam
+R-102 jacket (literature dH),-11.4998,cooling water
+R-103 jacket (Aspen),-2.038,cooling water
+E-101,24.6886,steam
+E-102,3.6857,steam
+E-103,-80.997,cooling water
+E-104,126.454,steam
+E-105,-57.797,cooling water
+E-106,9.154,steam
+E-107,-2.94,cooling water
+E-108,-6.812,cooling water
+E-109,7.036,steam
+M-101 agitator,0.0927,electricity
+R-101 agitator,0.4396,electricity
+R-103 agitator,0.0155,electricity
+S-101 drive,3.0,electricity
+S-102 drive,3.0,electricity
+C-101,1.4515,electricity
+C-102,1.5,electricity
+P-101,0.2856,electricity
+P-102,0.0372,electricity
+P-103,0.0763,electricity
+P-104,0.0327,electricity
+P-105,0.3232,electricity
+P-106,0.0326,electricity
+P-107,0.2979,electricity
+P-108,0.0253,electricity
+P-109,0.0232,electricity
+P-110,0.0213,electricity
+P-111,0.2924,electricity
+P-112,0.0262,electricity
+P-113,0.0001,electricity
+P-114,0.0039,electricity
+P-115,0.0002,electricity

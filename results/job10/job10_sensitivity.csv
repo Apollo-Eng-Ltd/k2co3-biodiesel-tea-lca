@@ -1,0 +1,29 @@
+case,scenario,gate_energy_g_MJ,RED_total_g_MJ,RED_saving_pct
+CWVO,base,2.92,10.24,89.1
+CWVO,methanol from coal,14.86,22.18,76.4
+CWVO,grid 0.30 kg/kWh,2.8,10.12,89.2
+CWVO,grid 0.70 kg/kWh,3.01,10.33,89.0
+CWVO,K2CO3 low,2.86,10.18,89.2
+CWVO,K2CO3 high,3.07,10.39,88.9
+CWVO,WWT anaerobic lagoon MCF 0.2,3.26,10.58,88.7
+CWVO,K2CO3 purge used as fertiliser,2.84,10.24,89.1
+BFVO,base,28.92,36.24,61.5
+BFVO,methanol from coal,40.8,48.12,48.8
+BFVO,grid 0.30 kg/kWh,28.8,36.12,61.6
+BFVO,grid 0.70 kg/kWh,29.0,36.32,61.4
+BFVO,K2CO3 low,28.86,36.18,61.5
+BFVO,K2CO3 high,29.06,36.38,61.3
+BFVO,WWT anaerobic lagoon MCF 0.2,29.23,36.55,61.1
+BFVO,K2CO3 purge used as fertiliser,28.84,36.24,61.5
+BFVO,oil factor low,20.02,27.34,70.9
+BFVO,oil factor high,35.72,43.04,54.2
+JCO,base,17.54,24.88,73.5
+JCO,methanol from coal,30.33,37.67,59.9
+JCO,grid 0.30 kg/kWh,17.34,24.68,73.7
+JCO,grid 0.70 kg/kWh,17.7,25.03,73.4
+JCO,K2CO3 low,17.47,24.81,73.6
+JCO,K2CO3 high,17.73,25.07,73.3
+JCO,WWT anaerobic lagoon MCF 0.2,18.13,25.47,72.9
+JCO,K2CO3 purge used as fertiliser,17.47,24.88,73.5
+JCO,oil factor low,11.75,19.09,79.7
+JCO,oil factor high,28.3,35.64,62.1

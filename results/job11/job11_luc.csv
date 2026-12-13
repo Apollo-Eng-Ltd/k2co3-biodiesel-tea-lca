@@ -1,0 +1,16 @@
+case,reference land use,CSR_tC_ha,CSA_tC_ha,el_kgCO2e_per_kg_oil,el_g_per_MJ_FAME_alloc,eB_applied,gate_energy_g_MJ,RED_total_g_MJ,RED_saving_pct,RED_plus_ILUC_g_MJ,saving_with_ILUC_pct
+JCO,annual cropland,20.299999999999997,52.5,-4.9159,-135.65,False,-118.1,-110.77,217.8,,
+JCO,grassland,39.4,52.5,-1.9999,-55.19,False,-37.64,-30.3,132.2,,
+JCO,"grassland, severely degraded (eB)",39.4,52.5,-1.9999,-55.19,True,-66.64,-59.3,163.1,,
+JCO,dry woodland 10-30 % canopy,49.0,52.5,-0.5343,-14.74,False,2.8,10.14,89.2,,
+JCO,scrubland,81.0,52.5,4.351,120.06,False,137.6,144.94,-54.2,,
+JCO,dry forest >30 % canopy (not RED II eligible),112.0,52.5,9.0837,250.65,False,268.2,275.53,-193.1,,
+EJCO,annual cropland,20.299999999999997,52.5,-4.9159,-135.03,False,-117.9,-110.57,217.6,,
+EJCO,grassland,39.4,52.5,-1.9999,-54.94,False,-37.81,-30.48,132.4,,
+EJCO,"grassland, severely degraded (eB)",39.4,52.5,-1.9999,-54.94,True,-66.81,-59.48,163.3,,
+EJCO,dry woodland 10-30 % canopy,49.0,52.5,-0.5343,-14.68,False,2.45,9.78,89.6,,
+EJCO,scrubland,81.0,52.5,4.351,119.52,False,136.64,143.97,-53.2,,
+EJCO,dry forest >30 % canopy (not RED II eligible),112.0,52.5,9.0837,249.52,False,266.64,273.97,-191.5,,
+BFVO,existing cropland,22.56,22.56,0.0,0.0,False,28.92,36.24,61.5,91.2,2.9
+BFVO,pasture (grassland),55.1,22.56,3.3221,86.95,False,115.87,123.19,-31.1,178.2,-89.6
+BFVO,cerrado-type scrubland (Africa value as proxy),93.0,22.56,7.1914,188.23,False,217.14,224.46,-138.8,279.5,-197.3

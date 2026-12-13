@@ -1,0 +1,87 @@
+{
+  "_note": "Paper 4 job 10. LCA goal/scope/inventory parameters. Every factor has a _src_ entry. GWP100 in kg CO2e. Foreground data come from job 7 (Aspen streams), job 8 (utilities) and job 9 (residue firing). Nothing from Papers 1, 3, PSE FTC or TEA_K2CO3 v1.",
+  "basis": {
+    "FAME_LHV_MJ_kg": 37.0,
+    "_src_FAME_LHV": "Directive (EU) 2018/2001 (RED II) Annex III, biodiesel 37 MJ/kg",
+    "LHV_MJ_kg": {"GLY": 16.0, "MEOH": 19.9, "FAME": 37.0, "FFA": 37.0, "TG": 37.0, "DG": 37.0, "MG": 37.0, "H2O": 0.0, "H2SO4": 0.0},
+    "_src_LHV": "Glycerol 16 MJ/kg: JRC (Edwards et al. 2019, EUR 28349) palm transesterification comments. Methanol 19.9 MJ/kg: JRC Table 30 basis. Glycerides and FFA set to the RED II pure plant oil value 37 MJ/kg.",
+    "GWP_CH4_fossil": 29.8, "GWP_CH4_biogenic": 27.0, "GWP_N2O": 273.0,
+    "_src_GWP": "IPCC AR6 WG1 Table 7.15 (GWP100). Background factors taken from JRC/ecoinvent use AR4/AR5 values; the mismatch is under 1 % of totals.",
+    "fossil_comparator_g_MJ": 94.0,
+    "_src_comparator": "RED II Annex V Part C point 19",
+    "RED_saving_threshold_new_plants": 0.65,
+    "_src_threshold": "RED II Article 29(10)(d): 65 % for installations starting operation from 1 January 2021"
+  },
+  "feedstock_kgCO2e_per_kg_oil": {
+    "waste_oil": 0.0,
+    "_src_waste_oil": "RED II Annex V C.18: wastes and residues carry zero emissions up to collection (ISO cut-off); used cooking oil eec = 0 (RED II Part D)",
+    "fresh_oil": 0.94,
+    "fresh_oil_range": [0.6, 1.2],
+    "_src_fresh_oil": "Derived from RED II Part D soybean biodiesel: eec 21.2 + oil extraction 3.2 g CO2e/MJ FAME (typical) = 24.4, divided by a FAME energy share of 0.958 (to undo the glycerol allocation) and multiplied by 37 MJ FAME per kg oil = 0.94 kg/kg oil at the Brazilian mill. Soybean used as proxy for the cottonseed-soybean blend (TEA prices BFVO as Brazilian soybean oil). Land-use change excluded.",
+    "jatropha_oil": 0.51,
+    "jatropha_oil_range": [0.3, 0.9],
+    "_src_jatropha": "Derived from Ndong et al. (2009) GCB Bioenergy 1:197, West Africa field study: 23.5 g CO2e/MJ JME, cultivation 52 %, pressing+refining+transport+distribution about 15 % (100 - 52 - 17 transesterification - 16 combustion). (0.52+0.15) x 23.5 = 15.7 g/MJ JME x 37 MJ/kg x 0.875 kg JME/kg oil (1.05/1.20 t/ha) = 0.51 kg/kg crude oil at the mill, including local transport. No land-use change (degraded-land assumption)."
+  },
+  "chemicals_kgCO2e_per_kg": {
+    "methanol_supply": 0.561,
+    "methanol_fossil_C_CO2": 1.3735,
+    "methanol_RED_full": 1.932,
+    "_src_methanol": "JRC (Edwards et al. 2019) Table 30/47, natural-gas methanol: supply 28.2 g/MJ, combustion 68.9 g/MJ, total 97.1 g/MJ at 19.9 MJ/kg. Fossil C = 44.01/32.04. Coal-based Chinese methanol (~300 g/MJ, Methanol Institute 2022) is a sensitivity.",
+    "K2CO3": 0.593,
+    "K2CO3_range": [0.34, 1.23],
+    "_src_K2CO3": "Oppon et al. (2024) Int J LCA 29:2257, Table 1, ecoinvent 3.4 cradle-to-gate 0.593 kg/kg. Range from KOH route stoichiometry (0.812 kg KOH/kg) with JRC KOH 0.419 (Table 32) and Oppon KOH 1.51.",
+    "H2SO4": 0.2175,
+    "_src_H2SO4": "JRC (Edwards et al. 2019) Table 22",
+    "KCl_for_credit": 0.353,
+    "_src_KCl": "Manning et al. (2025) Resour Conserv Recycl, Newcastle University: KCl cradle-to-gate 200-353 kg CO2e/t (upper value). Used only for K-equivalent fertiliser credits in sensitivity cases."
+  },
+  "energy": {
+    "grid_generation_g_kWh": 468.89,
+    "TD_loss_fraction": 0.115,
+    "_src_grid": "Ember (2026) via Our World in Data, Ghana 2024 lifecycle carbon intensity of generation 468.89 g CO2e/kWh; T&D losses 11.5 % (Enerdata, Ghana 2024). Delivered = 468.89/(1-0.115) = 529.8 g/kWh.",
+    "LPG_combustion_g_MJ": 63.2,
+    "LPG_upstream_g_MJ": 7.5,
+    "_src_LPG": "Combustion: IPCC 2006 Vol. 2 default LPG 63.1 kg CO2/TJ x1000 plus CH4 and N2O (check table). Upstream: ratio of DEFRA 2025 LPG well-to-tank 0.18551 to combustion 1.55713 kg CO2e/L (11.9 %).",
+    "biofuel_combustion_CH4_g_GJ": 3.0,
+    "biofuel_combustion_N2O_g_GJ": 0.6,
+    "_src_biocomb": "IPCC 2006 Vol. 2 Table 2.2, other liquid biofuels, energy industries (check). Applied to residue firing; biogenic CO2 not counted.",
+    "HFO_g_MJ": 94.2,
+    "diesel_g_MJ": 95.1,
+    "_src_fuels": "JRC (Edwards et al. 2019) Section 2.1: HFO 94.2, diesel 95.1 g CO2e/MJ including supply"
+  },
+  "transport": {
+    "truck_MJ_tkm": 0.81,
+    "tanker_FAME_MJ_tkm": 0.164,
+    "tanker_vegoil_MJ_tkm": 0.095,
+    "bulk_MJ_tkm": 0.101,
+    "_src_modes": "JRC (Edwards et al. 2019) Tables 70 (40 t truck, diesel), 79 (product tanker FAME, HFO), 80 (vegetable oil tanker, HFO), 76 (Handymax bulk, HFO)",
+    "km": {
+      "UCO_collection_truck": 100,
+      "fresh_oil_sea_Paranagua_Tema": 6340,
+      "port_to_plant_truck": 30,
+      "methanol_sea": 8000,
+      "K2CO3_sea": 18500,
+      "H2SO4_sea": 8000,
+      "FAME_sea_Tema_Rotterdam": 8132,
+      "waste_truck": 50
+    },
+    "_src_km": "UCO collection 100 km: JRC Table 230 assumption. Paranagua-Tema 6,340 km and Tema-Rotterdam 8,132 km: Fluent Cargo route data. Port-to-plant 30 km (plant near Tema), methanol and H2SO4 8,000 km, K2CO3 18,500 km (East Asia via the Cape) and waste 50 km are assumptions. Jatropha local transport is inside the jatropha factor."
+  },
+  "utilities": {
+    "cw_kWh_per_m3": 0.16, "cw_dT_K": 10.0, "cw_evap_kJ_kg": 2400.0, "cw_cycles": 4.0,
+    "steam_dh_kJ_kg": 2325.0, "boiler_eff": 0.85, "steam_latent_kJ_kg": 2120.0, "boiler_makeup": 0.10,
+    "_src_utilities": "Same values as job 8 p4_cost_params.json (utilities block)"
+  },
+  "waste": {
+    "COD_kg_per_kg": {"MEOH": 1.498, "GLY": 1.216, "FAME": 2.914, "FFA": 2.889, "MG": 2.648, "DG": 2.80, "TG": 2.88},
+    "_src_COD": "Stoichiometric oxygen demand of methanol, glycerol, methyl oleate, oleic acid, monoolein, diolein, triolein",
+    "WWT_kWh_per_kg_COD": 1.0,
+    "_src_WWT_kWh": "Assumption for aerated treatment (to verify in job 11)",
+    "WWT_Bo_kgCH4_kgCOD": 0.25, "WWT_MCF": 0.0, "WWT_MCF_sens": 0.2,
+    "_src_WWT_CH4": "IPCC 2019 Refinement Vol. 5 Ch. 6: Bo 0.25 kg CH4/kg COD; MCF 0 for well-managed aerobic treatment (base), 0.2 for an anaerobic lagoon (sensitivity) (check table values)",
+    "surplus_residue": "incinerated without energy recovery: fossil C counted, biogenic C not",
+    "K2CO3_purge": "landfilled as inert salt (base); fertiliser use (Boakye 2013 p. 110) as a sensitivity",
+    "ESWASTE": "hazardous incineration: fossil C of methanol counted; support fuel not included (flag)"
+  },
+  "prices_for_economic_allocation_USD_t": {"FAME": 1492.75, "glycerol": 550.0, "K2SO4": 630.0, "_src": "Job 9 p4_cashflow_params.json"}
+}

@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper and this archive."
+title: "Unsupported K2CO3 biodiesel: techno-economic and life cycle optimisation (models, data and scripts)"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/Apollo-Eng-Ltd/k2co3-biodiesel-tea-lca"
+keywords:
+  - biodiesel
+  - potassium carbonate
+  - techno-economic analysis
+  - life cycle assessment
+  - surrogate optimisation
+  - Aspen Plus
+  - Ghana
+authors:
+  - family-names: Mensah
+    given-names: Joseph Mawulorm
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+  - family-names: Boakye
+    given-names: Patrick
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+  - family-names: Boadi
+    given-names: David
+  - family-names: Kornyo
+    given-names: Oliver
+  - family-names: Ohemeng-Boahen
+    given-names: Godfred
+  - family-names: Boakye
+    given-names: Clement
+  - family-names: Obeng-Yeboah
+    given-names: Gabriel
+  - family-names: Ampomah
+    given-names: William
+  - family-names: Mensah
+    given-names: Patrick F.
+preferred-citation:
+  type: article
+  title: "Techno-economic and life cycle optimisation of biodiesel production with unsupported K2CO3 from waste, fresh and Jatropha oils in Ghana"
+  journal: "Journal of Cleaner Production"
+  authors:
+    - family-names: Mensah
+      given-names: Joseph Mawulorm
+    - family-names: Boakye
+      given-names: Patrick
+    - family-names: Boadi
+      given-names: David
+    - family-names: Kornyo
+      given-names: Oliver
+    - family-names: Ohemeng-Boahen
+      given-names: Godfred
+    - family-names: Boakye
+      given-names: Clement
+    - family-names: Obeng-Yeboah
+      given-names: Gabriel
+    - family-names: Ampomah
+      given-names: William
+    - family-names: Mensah
+      given-names: Patrick F.

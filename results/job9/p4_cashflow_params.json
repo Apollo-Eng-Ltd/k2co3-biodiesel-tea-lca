@@ -1,0 +1,62 @@
+{
+"_note": "Job 9 cash-flow parameters. Constant 2026 USD (real terms); the discount rate is a real rate. Every value has a _src_ entry. Job 8 cost parameters stay in results/job8/p4_cost_params.json.",
+"products": {
+  "FAME_price_USD_t": 1542.75,
+  "_src_FAME": "Fastmarkets EN-BD-0005 Biodiesel FAME 0 Outright fob ARA, 5 Nov 2026, USD 1,542.75/t (corrected value). Export parity; Ghana has no published biodiesel price.",
+  "FAME_freight_to_market_USD_t": 50.0,
+  "_src_freight": "Assumption: Tema to ARA product tanker freight and handling deducted to give a netback at the plant gate. Vary in job 15.",
+  "glycerol_price_USD_t": 550.0,
+  "_src_glycerol": "Crude glycerol, US export price May 2025, USD 550/t (IndexBox US Crude Glycerol Price Report 2025, via Chemtradeasia 2026). Product is 98.5-98.6 wt% glycerol with 0.7-0.9 wt% methanol, so not refined grade. Upper bound: refined glycerol SE Asia USD 1,090/t, Apr 2026 (Intratec).",
+  "glycerol_price_refined_USD_t": 1090.0,
+  "K2SO4_price_USD_t": 630.0,
+  "_src_K2SO4": "Potassium sulfate, Africa, Sep 2026, USD 0.63/kg (IMARC price tracker). Wet by-product salt; drying not costed (0.9-5.4 kg/h).",
+  "residue_to_boiler": true,
+  "_src_residue": "Organic residue (RESID + glycerol-decanter organic phase ORGPH: glycerides, FFA, FAME) burned in the plant boiler to displace LPG, up to the boiler fuel demand; the surplus stays as waste. Dual-fuel burner not costed.",
+  "LHV_MJ_kg": {"TG": 37.0, "DG": 36.5, "MG": 35.0, "FAME": 37.3, "FFA": 36.7, "MEOH": 19.9, "GLY": 16.0, "H2O": -2.44, "KOLEATE": 30.0, "H2SO4": 0.0},
+  "_src_LHV": "Typical lower heating values: vegetable oil and glycerides about 37 MJ/kg, biodiesel 37.3, methanol 19.9, glycerol 16.0; water as minus latent heat. Check against a handbook before publication.",
+  "FAME_density_kg_m3": 880.0,
+  "_src_density": "Boakye (2013) Appendix A.5 (same value as job 8)"
+},
+"benchmarks": {
+  "diesel_floor_GHS_L": 17.12,
+  "_src_diesel": "NPA ex-pump price floor for diesel, 1-15 Dec 2026 window (Adom Online, 2 Dec 2026). Includes taxes, levies and margins; ex-refinery price not published. Reference only.",
+  "diesel_density_kg_m3": 835.0,
+  "diesel_LHV_MJ_kg": 43.0,
+  "_src_diesel_props": "Typical values (check)"
+},
+"finance": {
+  "discount_rate": 0.10,
+  "discount_rate_alt": 0.15,
+  "_src_discount": "Real after-tax discount rate 10 % (base, common in biodiesel TEAs); 15 % as a Ghana country-risk case. Bank of Ghana policy rate 14 % nominal (June 2026, Deloitte Doing Business in Ghana 2026).",
+  "plant_life_y": 20,
+  "construction_y": 2,
+  "FCI_schedule": [0.6, 0.4],
+  "_src_schedule": "Turton et al. (2018) Ch. 10 worked-example convention: 2-year construction, 60 % / 40 %",
+  "land_frac_FCI": 0.02,
+  "_src_land": "Assumption: land 2 % of FCI, bought at year 0 and recovered at the end",
+  "salvage_frac_FCI": 0.0,
+  "first_year_capacity": 1.0,
+  "_src_capacity": "Full output from the first operating year (vary in job 15)",
+  "CIT_rate": 0.25,
+  "_src_CIT": "Ghana general corporate income tax rate 25 % (PwC Worldwide Tax Summaries, reviewed 11 Mar 2026)",
+  "GSL_rate": 0.0,
+  "_src_GSL": "Growth and Sustainability Levy, Category C, 2.5 % of profit before tax, not deductible (Act 1095 as amended by Act 1131): applies to 2023-2028 only. Operation starts after 2028, so 0 in the base case; 0.025 as a sensitivity.",
+  "capital_allowance_rate": 0.30,
+  "capital_allowance_method": "pooled_declining",
+  "_src_CA": "Income Tax Act 2015 (Act 896) Third Schedule, Class 2 (plant and machinery used in manufacturing): 30 % on a pooled reducing balance (PwC Worldwide Tax Summaries, Ghana, Deductions, reviewed 11 Mar 2026). Remaining pool written off as a balancing allowance in the last year (salvage 0).",
+  "loss_carry_forward_y": 5,
+  "_src_loss": "Assumption: unrelieved losses carried forward 5 years (check Act 896 s.17 for the sector)",
+  "book_depreciation_frac_FCI": 0.10,
+  "_src_book_dep": "Turton et al. (2018) Table 8.2: depreciation 0.10 FCI, used only to report COM including depreciation"
+},
+"working_capital": {
+  "method": "itemised",
+  "raw_material_days": {"oil": 14, "methanol": 14, "K2CO3": 30, "H2SO4": 30},
+  "product_days": {"FAME": 7, "glycerol": 14},
+  "receivable_days": 30,
+  "payable_days": 30,
+  "cash_days_of_COM": 7,
+  "_src_WC": "Itemised working capital (raw-material and product inventories, receivables, cash, less payables) after Towler and Sinnott (2013) Ch. 9. Inventory days match the job 8 storage days. Products held at manufacturing cost. Turton's 15 % of FCI is reported as a check.",
+  "turton_frac_FCI": 0.15
+}
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.joblib
+results/job14/models/
+results/job15/models_full/
+results/job16/stage/
+results/job15/PROGRESS_job15.txt
+*_run.his

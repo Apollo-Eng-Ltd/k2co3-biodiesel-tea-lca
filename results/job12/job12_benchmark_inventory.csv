@@ -1,0 +1,7 @@
+source,catalyst,methanol_kg_t,catalyst_kg_t,electricity_kWh_t,process_heat
+This study CWVO,K2CO3,114.5,9.0,10.6,655 MJ own residue
+This study JCO,K2CO3,122.3,11.3,17.6,1792 MJ own residue
+Ndong et al. 2009,NaOH,112.0,18.0,22.0,968 MJ natural gas
+JRC 2019 rapeseed,not stated,95.3,,42.0,1229 MJ steam
+Achten et al. 2010,NaOH,206.2,8.7,,not read
+Khanam et al. 2021 (0.88 kg/L),NaOH,227.3,13.6,,not read

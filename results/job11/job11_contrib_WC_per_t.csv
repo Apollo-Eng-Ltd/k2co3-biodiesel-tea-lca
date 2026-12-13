@@ -1,0 +1,7 @@
+case,oil supply,oil transport,methanol supply,K2CO3 supply,H2SO4 supply,chemicals transport,electricity,LPG (supply + combustion),"residue firing (fossil C, CH4, N2O)",carbonate CO2 vent,wastewater treatment,solid and hazardous waste,plant water consumption,total gate (unallocated),distribution to Rotterdam
+CWVO,0.0,0.0,0.22898,0.045187,0.00042739,0.0,0.0028708,0.0,0.0,0.0,0.0026434,0.0,0.21317,0.49328,0.0
+SWVO,0.0,0.0,0.22914,0.04607,0.00050649,0.0,0.0028769,0.0,0.0,0.0,0.0026737,0.0,0.213,0.49427,0.0
+BFVO,0.19184,0.0,0.22786,0.042699,0.0002049,0.0,0.0028538,0.0,0.0,0.0,0.0024137,0.0,0.21443,0.6823,0.0
+BWVO,0.0,0.0,0.22898,0.045694,0.00047298,0.0,0.0028748,0.0,0.0,0.0,0.0026418,0.0,0.21312,0.49378,0.0
+EJCO,0.0,0.0,0.23725,0.056102,0.0012683,0.0,0.0033285,0.0,0.0,0.0,0.0043322,0.0,0.28604,0.58832,0.0
+JCO,0.0,0.0,0.24457,0.056521,0.0042707,0.0,0.0047994,0.0,0.0,0.0,0.0045986,0.0,0.59369,0.90845,0.0

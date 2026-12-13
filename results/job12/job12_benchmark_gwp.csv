@@ -1,0 +1,19 @@
+feedstock,source,GWP_g_MJ,to_market,own,saving_vs_94
+Waste oil,"This study, RED II to Rotterdam",10.239,True,True,0.891
+Waste oil,"This study, plant gate",3.05,False,True,0.968
+Waste oil,RED II typical value,11.2,True,False,0.881
+Waste oil,RED II default value,14.9,True,False,0.841
+Waste oil,JRC 2026 proposed typical,11.1,True,False,0.882
+Waste oil,"Foteinis 2020, Greece",14.0,False,False,0.851
+Waste oil,"Casas 2024, UCO shipped to Spain",16.422,False,False,0.825
+Waste oil,"Casas 2024, made in Colombia",8.232,False,False,0.912
+Waste oil,"Patel 2025, India",5.946,False,False,0.937
+Waste oil,"McManus 2011, UK plant 1",10.394,False,False,0.889
+Waste oil,"McManus 2011, UK plant 2",6.909,False,False,0.926
+Soybean-type oil,"This study, RED II to Rotterdam",36.236,True,True,0.615
+Soybean-type oil,RED II typical value,42.2,True,False,0.551
+Soybean-type oil,RED II default value,47.0,True,False,0.5
+Soybean-type oil,JRC 2026 proposed typical,32.0,True,False,0.66
+Jatropha,"This study, RED II to Rotterdam",24.881,True,True,0.735
+Jatropha,"This study, ISO well to wheel",25.013,True,True,0.734
+Jatropha,"Ndong 2009, West Africa",23.5,True,False,0.75

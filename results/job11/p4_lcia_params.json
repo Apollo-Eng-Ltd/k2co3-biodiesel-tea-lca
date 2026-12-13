@@ -1,0 +1,99 @@
+{
+  "_note": "Paper 4 job 11. Impact assessment beyond GWP using open factors only (no ecoinvent or other commercial database). Every value has a _src_ entry. Values marked 'estimate' are derived by us from open data and carry a range for jobs 14-16. Values marked 'recalled' were entered from memory of the cited source and must be checked before submission.",
+  "characterisation": {
+    "AP_molH_per_kg": {"SO2": 1.31, "NOx": 0.74, "NH3": 3.02},
+    "_src_AP": "EF 3.0/3.1 acidification, accumulated exceedance (Seppala et al. 2006; Posch et al. 2008). Fazio et al. (2018) EUR 29600, Table 9: SO2 1.31, NO2 0.74, NH3 3.02 mol H+ eq/kg. EF 3.1 (Andreasi Bassi et al. 2023, EUR 31414) changed only regionalised SO2 flows.",
+    "EPf_kgP_per_kg": {"P_water": 1.0, "PO4_water": 0.33, "P_soil": 0.05},
+    "_src_EPf": "EF 3.x freshwater eutrophication (EUTREND/CARMEN): phosphorus to fresh water 1.0, phosphate 0.33, phosphorus to (agricultural) soil 0.05 kg P eq/kg (EF LCIA method dataset, Oekobaudat/ILCD node).",
+    "EPm_kgN_per_kg": {"NOx_air": 0.389, "NH3_air": 0.092, "N_water": 1.0},
+    "EPm_NOx_air_alt": 0.039,
+    "_src_EPm": "EF 3.x marine eutrophication (ReCiPe 2008 fate, Struijs et al.): N to water 1.0 kg N eq/kg N. NOx 0.389 and NH3 0.092 kg N eq/kg recalled from the EF 3.0 CF list; ReCiPe 2008 gives 0.039 for NOx. CHECK the NOx value in the EF 3.1 CF workbook; the 0.039 value is run as a sensitivity."
+  },
+  "fuel_emissions_g_per_MJ_fuel": {
+    "ship_HFO": {"NOx": 1.98, "SO2": 0.247},
+    "truck_diesel": {"NOx": 0.70, "SO2": 0.0023},
+    "tractor_diesel": {"NOx": 0.82, "SO2": 0.0023},
+    "gas_power": {"NOx": 0.089, "SO2": 0.00028},
+    "liquid_power": {"NOx": 0.142, "SO2": 0.098},
+    "gas_boiler": {"NOx": 0.089, "SO2": 0.0},
+    "residue_boiler": {"NOx": 0.150, "SO2": 0.0},
+    "residue_boiler_NOx_range": [0.10, 0.50],
+    "_src_fuels": "Ship: IMO 2020 global sulphur cap 0.5 % S gives 10 g SO2/kg fuel (40.5 MJ/kg); NOx 80 g/kg fuel for slow-speed engines on residual fuel (EMEP/EEA Guidebook 1.A.3.d, recalled). Truck: NOx about 30 g/kg fuel for Euro II-III heavy trucks typical of the Ghanaian fleet (estimate from EMEP/EEA 1.A.3.b); Ghana diesel 50 ppm S (NPA standard since 2017). Tractor: EMEP/EEA 1.A.4.c non-road, about 35 g NOx/kg fuel (recalled). Power and boilers: EMEP/EEA 2019 Tier 1, 1.A.1 gaseous fuels NOx 89, SO2 0.281 g/GJ; liquid fuels NOx 142 g/GJ, SO2 for 0.2 % S light crude (recalled; estimate). Residue boiler: liquid organic residue, no fuel S or N, 150 g NOx/GJ (estimate, range 100-500)."
+  },
+  "grid": {
+    "gas_share": 0.59, "liquid_share": 0.012, "hydro_share": 0.391,
+    "thermal_eff": 0.35, "fuel_upstream_CED": 1.10, "TD_loss_fraction": 0.115,
+    "thermal_water_L_per_kWh_gen": 0.4,
+    "hydro_reservoir_m3_per_kWh": 3.046, "akosombo_kpong_share_of_hydro": 0.86,
+    "_src_grid": "2024 generation: hydro 39.1 %, thermal 60.2 %, RE 0.5 %, imports 0.2 % (GRIDCo/Energy Commission 2025 Electricity Supply Plan); gas 59 % of generation (Enerdata 2024), remainder of thermal on light crude/diesel. Average thermal efficiency 35 % and gas supply energy 10 % are estimates (mix of simple- and combined-cycle plants). Thermal consumptive water 0.4 L/kWh (estimate; open-cycle plants use little). Reservoir evaporation: Akosombo-Kpong 846 m3/GJ = 3.046 m3/kWh (Mekonnen and Hoekstra 2012, HESS 16:179); Akosombo+Kpong 7,450 of 8,661 GWh planned hydro (GRIDCo 2025 ESP). Reservoir evaporation is a sensitivity only, as most LCA water methods exclude it."
+  },
+  "CED_fossil": {
+    "methanol_MJ_kg": 32.5, "methanol_range": [30.0, 38.0],
+    "K2CO3_MJ_kg": 8.0, "K2CO3_range": [5.0, 17.0],
+    "H2SO4_MJ_kg": 0.0, "H2SO4_range": [-2.0, 2.0],
+    "diesel_MJ_per_MJ": 1.20, "HFO_MJ_per_MJ": 1.08, "LPG_MJ_per_MJ": 1.12, "natural_gas_MJ_per_MJ": 1.10,
+    "jatropha_oil_MJ_kg": 1.8, "jatropha_oil_range": [1.0, 4.0],
+    "fertiliser_MJ_per_kg": {"N": 45.0, "P2O5": 15.0, "K2O": 8.0, "pesticide_ai": 200.0},
+    "fossil_diesel_comparator_MJ_per_MJ": 1.20,
+    "_src_CED": "Methanol: natural-gas route, 28-31 GJ gas per t methanol plus gas supply (IRENA and Methanol Institute 2021, Innovation Outlook Renewable Methanol; estimate), feedstock energy included. K2CO3: estimate from the Oppon et al. (2024) GWP of 0.593 kg CO2e/kg with an electricity-dominated chemical chain (range covers the KOH route). H2SO4: sulfur-burning plants export heat; zero with range. Fuel supply ratios: JRC (Edwards et al. 2019) well-to-tank energy (diesel 0.20, HFO 0.08, LPG 0.12 MJ/MJ; recalled). Jatropha oil: Ndong et al. (2009): 0.21 MJ fossil/MJ JME, of which cultivation 12 % and transport 15 %; with pressing about 0.057 MJ/MJ JME x 37 x 0.875 = 1.8 MJ/kg crude oil (estimate). Fertiliser and pesticide energy: typical values (Wood and Cowie 2004 review; recalled). Fossil diesel 1.20 MJ/MJ (JRC well-to-wheel)."
+  },
+  "background_emissions_g_per_kg": {
+    "methanol": {"NOx": 1.2, "SO2": 0.10},
+    "K2CO3": {"NOx": 0.4, "SO2": 0.3},
+    "H2SO4": {"NOx": 0.0, "SO2": 2.0},
+    "N_fertiliser_per_kg_N": {"NOx": 2.0, "SO2": 0.0},
+    "P2O5_fertiliser": {"NOx": 0.0, "SO2": 5.0},
+    "range_factor": [0.33, 3.0],
+    "_src_bg": "Estimates. Methanol: about 10 MJ of gas fired per kg in the reformer at 89 g NOx/GJ, plus gas supply. K2CO3: about 1 kWh-equivalent of coal-heavy electricity per kg (from GWP 0.593). H2SO4: double-contact plants emit 0.26-2.6 kg SO2/t acid (EU BREF LVIC-AAF), upper part taken. P fertiliser: 2.5 kg H2SO4/kg P2O5 at the same SO2 rate. Range factor 1/3 to 3 for sensitivity."
+  },
+  "water_consumption_kg_per_kg": {
+    "methanol": 2.0, "K2CO3": 5.0, "H2SO4": 0.5,
+    "boiler_blowdown_fraction_of_steam": 0.03,
+    "_src_water": "Estimates for cooling and process water consumed in chemical production. Boiler blowdown 3 % of steam returned to drain; rest of make-up counted as consumed. Cooling tower: evaporation consumed, blowdown returned. Wash water: consumption = water withdrawn minus water leaving in the wastewater."
+  },
+  "agriculture": {
+    "IPCC": {"FracGASF": 0.11, "FracGASM": 0.21, "FracGASM_low": 0.05, "FracLEACH_wet": 0.24, "FracLEACH_dry": 0.0},
+    "_src_IPCC": "IPCC 2019 Refinement Vol. 4 Ch. 11, Table 11.3: FracGASF 0.11 (synthetic), FracGASM 0.21 (organic), FracLEACH-(H) 0.24 in wet climates and 0 where evapotranspiration exceeds precipitation. FracGASM 0.05 as a low case for cake worked into the soil (estimate).",
+    "jatropha": {
+      "oil_kg_ha_y": 1200.0, "seed_kg_ha_y": 4000.0, "alloc_to_oil": 1.0,
+      "N_mineral_kg_ha_y": 9.0, "N_organic_kg_ha_y": 84.0, "P2O5_mineral_kg_ha_y": 9.0, "K2O_mineral_kg_ha_y": 4.0,
+      "P_loss_water_kg_ha_y": 0.5, "P_loss_range": [0.2, 2.0],
+      "seed_truck_km": 50.0, "field_diesel_MJ_ha_y": 0.0, "blue_water_m3_ha_y": 0.0,
+      "_src": "Ndong et al. (2009): seed 4 t/ha, crude oil 1.2 t/ha; mineral fertiliser years 1-4 (100, 150, 200, 248 kg/ha NPK 16-26-12 plus 201 kg/ha ammonium nitrate) averaged over 20 years; from year 5 the press cake (3.75 % N, 0.9 % P2O5, 1.1 % K2O) is returned, 2.8 t/ha over 16 of 20 years = 84 kg N/ha/y. Full burden on the oil, as in the job 10 factor. Manual field work, rainfed. P loss to water 0.5 kg P/ha/y is an estimate (SALCA-type run-off and erosion for low-input tropical land)."
+    },
+    "soybean": {
+      "beans_kg_ha_y": 3400.0, "oil_mass_fraction": 0.19, "alloc_oil_energy": 0.36,
+      "N_mineral_kg_ha_y": 5.0, "N_residue_kg_ha_y": 45.0, "P2O5_kg_ha_y": 80.0, "K2O_kg_ha_y": 80.0, "pesticide_ai_kg_ha_y": 3.0,
+      "field_diesel_MJ_ha_y": 1950.0, "bean_truck_km": 1000.0, "crush_fossil_MJ_per_kg_beans": 0.40,
+      "crush_water_kg_per_kg_beans": 0.10,
+      "P_loss_water_kg_ha_y": 0.5, "P_loss_range": [0.2, 2.0],
+      "blue_water_m3_ha_y": 0.0,
+      "_src": "Brazilian soybean, typical values (estimate): yield 3.4 t/ha (CONAB recent seasons), oil 19 % by mass; energy allocation oil/meal at the crusher 0.36 (oil 0.19 x 37 MJ vs meal 0.81 x 15.5 MJ, as in the RED II method); biological N fixation, starter N 5 kg/ha; residue N 45 kg/ha for leaching (IPCC 2019); P2O5 and K2O 80 kg/ha; 55 L diesel/ha; 1,000 km truck to crusher and port; crushing 0.4 MJ fossil/kg beans. Rainfed. Used only for the non-GWP categories; GWP keeps the RED II-derived 0.94 kg/kg."
+    }
+  },
+  "LUC": {
+    "method": "RED II Annex V Part C point 7: el = (CSR - CSA) x 3.664 x 1/20 x 1/P - eB, here per kg oil and before FAME/glycerol allocation",
+    "_src_stocks": "Commission Decision 2010/335/EU: SOCST tropical dry LAC 35, tropical moist LAC 47 t C/ha (Table 1); FLU annual cropland full tillage 0.58 (dry), 0.48 (moist) (Table 2); perennial crops FLU 1 (Table 4); grassland tropical dry 4.4, moist 8.1 t C/ha (Table 13); scrubland tropical Africa 46 (Table 15); tropical dry forest Africa 10-30 % canopy 14, >30 % 77 t C/ha (Tables 16-17); Jatropha CVEG 17.5 t C/ha (Table 12). eB 29 g CO2e/MJ for severely degraded land (RED II Annex V C.8). ILUC: RED II Annex VIII, oil crops 55 (33-66) g CO2e/MJ, reported for food crops only.",
+    "eB_g_MJ": 29.0,
+    "ILUC_oilcrops_g_MJ": 55.0, "ILUC_range": [33.0, 66.0],
+    "jatropha": {
+      "actual": {"SOC": 35.0, "FLU": 1.0, "CVEG": 17.5},
+      "scenarios": {
+        "annual cropland": {"SOC": 35.0, "FLU": 0.58, "CVEG": 0.0},
+        "grassland": {"SOC": 35.0, "FLU": 1.0, "CVEG": 4.4},
+        "grassland, severely degraded (eB)": {"SOC": 35.0, "FLU": 1.0, "CVEG": 4.4, "eB": true},
+        "dry woodland 10-30 % canopy": {"SOC": 35.0, "FLU": 1.0, "CVEG": 14.0},
+        "scrubland": {"SOC": 35.0, "FLU": 1.0, "CVEG": 46.0},
+        "dry forest >30 % canopy (not RED II eligible)": {"SOC": 35.0, "FLU": 1.0, "CVEG": 77.0}
+      }
+    },
+    "soybean": {
+      "actual": {"SOC": 47.0, "FLU": 0.48, "CVEG": 0.0},
+      "scenarios": {
+        "existing cropland": {"SOC": 47.0, "FLU": 0.48, "CVEG": 0.0},
+        "pasture (grassland)": {"SOC": 47.0, "FLU": 1.0, "CVEG": 8.1},
+        "cerrado-type scrubland (Africa value as proxy)": {"SOC": 47.0, "FLU": 1.0, "CVEG": 46.0}
+      }
+    }
+  }
+}

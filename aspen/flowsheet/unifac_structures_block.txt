@@ -1,0 +1,47 @@
+STRUCTURES
+    STRUCTURES FAME C1 C2 S / C2 C3 D / C3 C4 S / C4  &
+        C5 S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9  &
+        S / C9 C10 S / C10 C11 S / C11 O12 S / C11 O13  &
+        D / O12 C14 S / C1 C15 S / C15 C16 S / C16 C17  &
+        S / C17 C18 S / C18 C19 S / C19 C20 S / C20  &
+        C21 S
+
+PROP-DATA
+    PROP-LIST ATOMNO / NOATOM
+    PVAL FAME 6 1 8 / 19. 36. 2.
+
+STRUCTURES
+    STRUCTURES FFA C1 C2 S / C2 C3 D / C3 C4 S / C4 C5  &
+        S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        C9 C10 S / C10 C11 S / C11 O12 S / C11 O13 D /  &
+        C1 C14 S / C14 C15 S / C15 C16 S / C16 C17 S /  &
+        C17 C18 S / C18 C19 S / C19 C20 S
+
+PROP-DATA
+    PROP-LIST ATOMNO / NOATOM
+    PVAL FFA 6 1 8 / 18. 34. 2.
+
+STRUCTURES
+    STRUCTURES TG C22 C23 S / C23 C24 S / C24 C25 D /  &
+        C26 C27 S / C27 C28 S / C28 C29 S / C29 C30 S /  &
+        C30 C31 S / C31 C32 D / C33 C34 D / C34 C35 S /  &
+        C35 C36 S / C36 C37 S / C37 C38 S / C38 C39 S /  &
+        C33 C40 S / C1 C2 S / C40 C41 S / C1 O3 S /  &
+        C41 C42 S / C2 C4 S / C42 C43 S / C2 O5 S /  &
+        C43 C44 S / O3 C7 S / C44 C45 S / C4 O6 S /  &
+        C45 C46 S / O5 C8 S / C46 C47 S / O6 C9 S /  &
+        C25 C48 S / C7 O10 D / C48 C49 S / C7 C11 S /  &
+        C49 C50 S / C8 O13 D / C50 C51 S / C8 C14 S /  &
+        C51 C52 S / C9 O16 D / C52 C53 S / C9 C17 S /  &
+        C53 C54 S / C11 C12 S / C54 C55 S / C12 C39 S /  &
+        C32 C56 S / C14 C15 S / C56 C57 S / C15 C26 S /  &
+        C57 C58 S / C17 C18 S / C58 C59 S / C18 C19 S /  &
+        C59 C60 S / C19 C20 S / C60 C61 S / C20 C21 S /  &
+        C61 C62 S / C21 C22 S / C62 C63 S
+
+PROP-DATA
+    PROP-LIST ATOMNO / NOATOM
+    PVAL TG 6 1 8 / 57. 104. 6.
+
+ESTIMATE ALL
+    NRTL ALL ALL UNIFAC

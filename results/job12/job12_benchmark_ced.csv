@@ -1,0 +1,12 @@
+feedstock,source,fossil_MJ_per_MJ,basis,inverse
+Waste oil,"This study, CWVO delivered",0.149,"fossil CED, delivered Rotterdam",6.704
+Waste oil,"This study, CWVO gate unallocated",0.114,"fossil CED, gate",8.74
+Waste oil,Patel and Singh 2025,0.183,"total CED, gate (abstract)",5.457
+Waste oil,McManus 2011 plant 1,0.333,"embodied energy, gate",3.0
+Waste oil,McManus 2011 plant 2,0.242,"embodied energy, gate",4.125
+Soybean-type oil,"This study, BFVO delivered",0.308,"fossil CED, delivered",3.243
+Soybean-type oil,"Pradhan et al. 2011, US",0.181,"fossil energy ratio 5.54, plant gate",5.54
+Jatropha,"This study, JCO delivered",0.207,"fossil CED, delivered",4.827
+Jatropha,Ndong et al. 2009,0.211,"fossil energy, well to tank",4.739
+Jatropha,Achten et al. 2010,0.222,non-renewable energy per MJ in engine; reported NER 1.85,4.505
+Jatropha,"Khanam et al. 2021, prototype",2.499,fossil CED per 400 L,0.4

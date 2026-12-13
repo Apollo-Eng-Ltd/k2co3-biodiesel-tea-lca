@@ -1,0 +1,321 @@
+loaded
+run finished
+PER_ERROR=0
+--- stream ACIDIN  T=25.0  total kg/h=0.719
+    VOLFLMX m3/h = 0.00653376992
+    MIX H2SO4            0.7190
+--- stream CATIN  T=None  total kg/h=0.0
+    VOLFLMX m3/h = 0.0
+    CIS K2CO3           13.1290
+--- stream CATMIX  T=39.6998939  total kg/h=318.735484
+    VOLFLMX m3/h = 6.8490763
+    MIX TG               0.0000
+    MIX DG               0.0000
+    MIX MG               0.0000
+    MIX FAME             0.0000
+    MIX FFA              0.0000
+    MIX MEOH           317.7022
+    MIX GLY              0.0000
+    MIX H2O              1.0333
+    MIX H2SO4            0.0000
+    MIX KOLEATE          0.0000
+    CIS K2CO3           50.6954
+--- stream CATPRG  T=None  total kg/h=0.0
+    VOLFLMX m3/h = 0.0
+    CIS K2CO3           12.1641
+--- stream CATREC  T=None  total kg/h=0.0
+    VOLFLMX m3/h = 0.0
+    CIS K2CO3           37.5664
+--- stream CO2VENT  T=51.61  total kg/h=0.307271295
+    VOLFLMX m3/h = 2.09469057
+    MIX CO2              0.3073
+--- stream ESTPH  T=50.0000071  total kg/h=1276.32546
+    VOLFLMX m3/h = 25.5107252
+    MIX TG              18.3719
+    MIX DG               8.1571
+    MIX MG               0.6255
+    MIX FAME          1239.4152
+    MIX MEOH             8.6492
+    MIX GLY              1.1053
+    MIX H2O              0.0013
+--- stream ESTPH0  T=50.0  total kg/h=1280.79099
+    VOLFLMX m3/h = 25.5863592
+    MIX TG              18.3719
+    MIX DG               8.1571
+    MIX MG               0.6255
+    MIX FAME          1239.4152
+    MIX MEOH             8.6492
+    MIX GLY              1.1053
+    MIX H2O              0.0013
+    MIX KOLEATE          4.4655
+--- stream FAMEPROD  T=52.4497197  total kg/h=1239.41518
+    VOLFLMX m3/h = 24.2653344
+    MIX FAME          1239.4152
+--- stream GLYCON  T=35.0  total kg/h=10.9434251
+    VOLFLMX m3/h = 0.229970459
+    MIX TG               0.0000
+    MIX DG               0.0000
+    MIX MG               0.0001
+    MIX FAME             0.0579
+    MIX FFA              0.1077
+    MIX MEOH            10.3874
+    MIX GLY              0.2962
+    MIX H2O              0.0940
+    MIX H2SO4            0.0000
+--- stream GLYLIQ  T=120.0  total kg/h=134.122577
+    VOLFLMX m3/h = 1.93703621
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.5496
+    MIX FAME             2.2187
+    MIX FFA              3.8366
+    MIX MEOH             0.8377
+    MIX GLY            126.5520
+    MIX H2O              0.0403
+    MIX H2SO4            0.0342
+--- stream GLYNS  T=50.0  total kg/h=145.066002
+    VOLFLMX m3/h = 2.0414154
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.5497
+    MIX FAME             2.2767
+    MIX FFA              3.9443
+    MIX MEOH            11.2252
+    MIX GLY            126.8482
+    MIX H2O              0.1343
+    MIX H2SO4            0.0342
+--- stream GLYPH  T=49.9464158  total kg/h=145.563667
+    VOLFLMX m3/h = 2.04098603
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.5497
+    MIX FAME             2.2767
+    MIX MEOH            11.2252
+    MIX GLY            126.8482
+    MIX H2O              0.1343
+    MIX KOLEATE          4.4762
+--- stream GLYPH0  T=50.0  total kg/h=141.098138
+    VOLFLMX m3/h = 1.95702857
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.5497
+    MIX FAME             2.2767
+    MIX MEOH            11.2252
+    MIX GLY            126.8482
+    MIX H2O              0.1343
+    MIX KOLEATE          0.0107
+--- stream GLYPUR  T=60.0  total kg/h=128.610362
+    VOLFLMX m3/h = 1.73551125
+    MIX TG               0.0000
+    MIX DG               0.0001
+    MIX MG               0.3178
+    MIX FAME             0.6208
+    MIX FFA              0.2260
+    MIX MEOH             0.8299
+    MIX GLY            126.5418
+    MIX H2O              0.0403
+    MIX H2SO4            0.0337
+--- stream GLYREC  T=64.2263048  total kg/h=9.82177887
+    VOLFLMX m3/h = 0.219860033
+    MIX MG               0.0000
+    MIX FAME             0.0000
+    MIX FFA              0.0000
+    MIX MEOH             9.8120
+    MIX GLY              0.0000
+    MIX H2O              0.0098
+    MIX H2SO4            0.0000
+--- stream GLYVAP  T=120.0  total kg/h=10.9434251
+    VOLFLMX m3/h = 1815.21349
+    MIX TG               0.0000
+    MIX DG               0.0000
+    MIX MG               0.0001
+    MIX FAME             0.0579
+    MIX FFA              0.1077
+    MIX MEOH            10.3874
+    MIX GLY              0.2962
+    MIX H2O              0.0940
+    MIX H2SO4            0.0000
+--- stream GLYWW  T=71.1908166  total kg/h=1.12164629
+    VOLFLMX m3/h = 0.0215157203
+    MIX MG               0.0001
+    MIX FAME             0.0579
+    MIX FFA              0.1077
+    MIX MEOH             0.5755
+    MIX GLY              0.2962
+    MIX H2O              0.0842
+    MIX H2SO4            0.0000
+--- stream MEOHIN  T=25.0  total kg/h=144.252428
+    VOLFLMX m3/h = 3.03208989
+    MIX MEOH           144.2524
+--- stream MEOHREC  T=49.7778786  total kg/h=164.661334
+    VOLFLMX m3/h = 3.59412032
+    MIX TG               0.0000
+    MIX DG               0.0000
+    MIX MG               0.0000
+    MIX FAME             0.0000
+    MIX MEOH           163.6378
+    MIX GLY              0.0000
+    MIX H2O              1.0235
+    MIX KOLEATE          0.0000
+--- stream NEUTOUT  T=50.0  total kg/h=145.066002
+    VOLFLMX m3/h = 2.0414154
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.5497
+    MIX FAME             2.2767
+    MIX FFA              3.9443
+    MIX MEOH            11.2252
+    MIX GLY            126.8482
+    MIX H2O              0.1343
+    MIX H2SO4            0.0342
+    CIS K2SO4            1.2167
+--- stream OILIN  T=60.0  total kg/h=1267.1573
+    VOLFLMX m3/h = 24.1201409
+    MIX TG            1263.2130
+    MIX FFA              3.9443
+--- stream ORGPH  T=60.0  total kg/h=5.51221258
+    VOLFLMX m3/h = 0.107508852
+    MIX TG               0.0000
+    MIX DG               0.0534
+    MIX MG               0.2318
+    MIX FAME             1.5979
+    MIX FFA              3.6106
+    MIX MEOH             0.0079
+    MIX GLY              0.0102
+    MIX H2O              0.0000
+    MIX H2SO4            0.0005
+--- stream R0LIQ  T=51.61  total kg/h=1586.55045
+    VOLFLMX m3/h = 62.604664
+    MIX TG            1263.2130
+    MIX FAME             0.0000
+    MIX MEOH           317.7022
+    MIX GLY              0.0000
+    MIX H2O              1.1591
+    MIX KOLEATE          4.4762
+--- stream R0OUT  T=51.61  total kg/h=1586.85772
+    VOLFLMX m3/h = 62.6237598
+    MIX TG            1263.2130
+    MIX FAME             0.0000
+    MIX MEOH           317.7022
+    MIX GLY              0.0000
+    MIX H2O              1.1591
+    MIX CO2              0.3073
+    MIX KOLEATE          4.4762
+    CIS K2CO3           49.7304
+--- stream RESID  T=52.4497197  total kg/h=29.7864863
+    VOLFLMX m3/h = 1.11978686
+    MIX TG              18.3719
+    MIX DG               8.1571
+    MIX MG               0.6255
+    MIX MEOH             0.0865
+    MIX GLY              0.0111
+    MIX H2O              2.5344
+--- stream RXLIQ  T=51.61  total kg/h=1586.55045
+    VOLFLMX m3/h = 31.5304246
+    MIX TG              18.3719
+    MIX DG               8.2106
+    MIX MG               1.1751
+    MIX FAME          1241.6918
+    MIX MEOH           183.5122
+    MIX GLY            127.9536
+    MIX H2O              1.1591
+    MIX KOLEATE          4.4762
+--- stream SALT  T=None  total kg/h=0.0
+    VOLFLMX m3/h = 0.0
+    CIS K2SO4            1.2167
+--- stream SOAPST  T=50.0000071  total kg/h=4.46552863
+    VOLFLMX m3/h = 0.0756169537
+    MIX KOLEATE          4.4655
+--- stream SOLCAT  T=None  total kg/h=0.0
+    VOLFLMX m3/h = 0.0
+    CIS K2CO3           49.7304
+--- stream T1BOT  T=117.047807  total kg/h=1421.88912
+    VOLFLMX m3/h = 29.932862
+    MIX TG              18.3719
+    MIX DG               8.2106
+    MIX MG               1.1751
+    MIX FAME          1241.6918
+    MIX MEOH            19.8744
+    MIX GLY            127.9536
+    MIX H2O              0.1355
+    MIX KOLEATE          4.4762
+--- stream T1COOL  T=50.0  total kg/h=1421.88912
+    VOLFLMX m3/h = 28.2736059
+    MIX TG              18.3719
+    MIX DG               8.2106
+    MIX MG               1.1751
+    MIX FAME          1241.6918
+    MIX MEOH            19.8744
+    MIX GLY            127.9536
+    MIX H2O              0.1355
+    MIX KOLEATE          4.4762
+--- stream WASHED  T=52.4497197  total kg/h=1269.20166
+    VOLFLMX m3/h = 25.4458431
+    MIX TG              18.3719
+    MIX DG               8.1571
+    MIX MG               0.6255
+    MIX FAME          1239.4152
+    MIX MEOH             0.0865
+    MIX GLY              0.0111
+    MIX H2O              2.5344
+--- stream WASHWAT  T=52.4497197  total kg/h=133.8438
+    VOLFLMX m3/h = 2.3444562
+    MIX MEOH             8.5627
+    MIX GLY              1.0943
+    MIX H2O            124.1868
+--- stream WATERIN  T=50.0  total kg/h=126.72
+    VOLFLMX m3/h = 2.17843398
+    MIX H2O            126.7200
+--- block CATSEP  QCALC=10871.7142 [cal/sec]
+--- block CATSPL  B_PRES=1.5 [bar]
+--- block COOL1  QCALC=-14560.3103 [cal/sec]  QNET=-14560.3103 [cal/sec]  B_TEMP=50.0 [C]  B_PRES=1.2 [bar]
+--- block D1  QCALC=-415.748344 [cal/sec]  B_TEMP=50.0 [C]  B_PRES=1.2 [bar]
+--- block FAMEPUR  QCALC=-107.887902 [cal/sec]
+--- block GLYCND  QCALC=-926.431656 [cal/sec]  QNET=-926.431656 [cal/sec]  B_TEMP=35.0 [C]  B_PRES=1.5 [bar]
+--- block GLYDRY  COND_DUTY=-2155.72119 [cal/sec]  REB_DUTY=2225.72074 [cal/sec]  B_TEMP=1 [C]  B_PRES=1 [bar]
+--- block GLYFL  QCALC=2374.27114 [cal/sec]  QNET=2374.27114 [cal/sec]  B_TEMP=120.0 [C]  B_PRES=0.1 [bar]
+--- block GLYMIX  B_TEMP=49.9464158 [C]  B_PRES=1.2 [bar]
+--- block MIXCAT  B_TEMP=39.6998939 [C]  B_PRES=1.5 [bar]
+--- block NEUTR  QCALC=-296.280688 [cal/sec]  QNET=-296.280688 [cal/sec]  B_TEMP=50.0 [C]  B_PRES=1.2 [bar]
+--- block ORGDEC  QCALC=-1238.01191 [cal/sec]  B_TEMP=60.0 [C]  B_PRES=1.0 [bar]
+--- block R0  QCALC=-9899.48428 [cal/sec]  QNET=-9899.48428 [cal/sec]  B_TEMP=51.61 [C]  B_PRES=1.5 [bar]
+--- block R1  QCALC=-7378.16474 [cal/sec]  B_TEMP=1 [C]  B_PRES=1 [bar]  RES_TIME=1.78125791 [hr]
+--- block SALTSEP  QCALC=0.0 [cal/sec]
+--- block SOAPSEP  QCALC=2.4864121 [cal/sec]
+--- block T1  COND_DUTY=-24838.4361 [cal/sec]  REB_DUTY=38569.8918 [cal/sec]  B_TEMP=1 [C]  B_PRES=1 [bar]
+--- block WASH  QCALC=396.85307 [cal/sec]
+--- pres ACIDIN 1.5 [bar]
+--- pres CATIN 1.5 [bar]
+--- pres CATMIX 1.5 [bar]
+--- pres CATPRG 1.5 [bar]
+--- pres CATREC 1.5 [bar]
+--- pres CO2VENT 1.5 [bar]
+--- pres ESTPH 1.2 [bar]
+--- pres ESTPH0 1.2 [bar]
+--- pres FAMEPROD 1.2 [bar]
+--- pres GLYCON 1.5 [bar]
+--- pres GLYLIQ 0.1 [bar]
+--- pres GLYNS 1.2 [bar]
+--- pres GLYPH 1.2 [bar]
+--- pres GLYPH0 1.2 [bar]
+--- pres GLYPUR 1.0 [bar]
+--- pres GLYREC 1.0 [bar]
+--- pres GLYVAP 0.1 [bar]
+--- pres GLYWW 1.0 [bar]
+--- pres MEOHIN 1.5 [bar]
+--- pres MEOHREC 0.5463 [bar]
+--- pres NEUTOUT 1.2 [bar]
+--- pres OILIN 1.5 [bar]
+--- pres ORGPH 1.0 [bar]
+--- pres R0LIQ 1.5 [bar]
+--- pres R0OUT 1.5 [bar]
+--- pres RESID 1.2 [bar]
+--- pres RXLIQ 1.5 [bar]
+--- pres SALT 1.2 [bar]
+--- pres SOAPST 1.2 [bar]
+--- pres SOLCAT 1.5 [bar]
+--- pres T1BOT 0.5463 [bar]
+--- pres T1COOL 1.2 [bar]
+--- pres WASHED 1.2 [bar]
+--- pres WASHWAT 1.2 [bar]
+--- pres WATERIN 1.5 [bar]

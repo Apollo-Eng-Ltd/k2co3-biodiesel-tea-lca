@@ -1,0 +1,38 @@
+group,parameter,distribution,values,feeds,source
+TEA,oil_waste_USD_t,U,892 / 1338,CWVO,"UCO FOB Straits 1,115 USD/t (job 8) +/-20 % (job 9 sensitivity range)"
+TEA,oil_fresh_USD_t,U,944 / 1416,BFVO,"soybean oil FOB Paranagua 1,180 USD/t (job 8) +/-20 %"
+TEA,oil_jatropha_USD_t,T,473 / 600 / 1000,JCO,Osei et al. (2016) Ghana crude Jatropha oil 473 / 600 / 1000 USD/t
+TEA,FAME0_USD_t,U,1290 / 1795,CWVO BFVO JCO,"FAME 0 FOB ARA: 1,288 (Argus, 25 Mar 2025) to 1,543 (5 Nov 2026) and the same step above"
+TEA,UCOME_premium_USD_t,U,0 / 215,CWVO,"UCOME over FAME 0 FOB ARA: 0 (sold as FAME 0) to 215 (Argus, 25 Mar 2025)"
+TEA,freight_USD_t,U,30 / 80,CWVO BFVO JCO,"Tema-ARA freight and handling, 50 USD/t assumption (job 9), my range"
+TEA,methanol_USD_t,U,510 / 850,CWVO BFVO JCO,Methanex APCP 680 USD/t (Dec 2026) +/-25 %
+TEA,K2CO3_USD_t,U,956 / 1594,CWVO BFVO JCO,"K2CO3 1,275 USD/t (job 8) +/-25 %"
+TEA,H2SO4_USD_t,U,122.5 / 227.5,CWVO BFVO JCO,H2SO4 175 USD/t (job 8) +/-30 %
+TEA,glycerol_USD_t,T,300 / 550 / 800,CWVO BFVO JCO,crude glycerol 550 USD/t (job 9) +/-250
+TEA,K2SO4_USD_t,U,472.5 / 787.5,CWVO BFVO JCO,K2SO4 630 USD/t (job 9) +/-25 %
+TEA,capital_factor,T,0.7 / 1 / 1.5,CWVO BFVO JCO,AACE Class 4 estimate accuracy -30 % / +50 % on all equipment (location_factor)
+TEA,maintenance_x_FCI,U,0.02 / 0.1,CWVO BFVO JCO,Turton et al. (2018) Table 8.2 range
+TEA,taxes_insurance_x_FCI,U,0.014 / 0.05,CWVO BFVO JCO,Turton et al. (2018) Table 8.2 range
+TEA,distribution_x_COM,U,0.02 / 0.2,CWVO BFVO JCO,Turton et al. (2018) Table 8.2 range
+TEA,RnD_x_COM,U,0 / 0.05,CWVO BFVO JCO,Turton 0.05 COM as the upper end; 0 for a licensed small plant (my range)
+TEA,operator_GHS_month,U,2156 / 4453,CWVO BFVO JCO,"Paylab Ghana 2026, machine operator, 80 % range"
+TEA,energy_price_factor,U,0.75 / 1.25,CWVO BFVO JCO,LPG (NPA floor) and electricity (PURC) prices +/-25 %
+LCA,methanol_supply_kg_kg,U,0.408 / 0.561,CWVO BFVO JCO,methanol supply GHG: JRC proposed Annex V 20.5 g/MJ (0.408) to current 28.2 g/MJ (0.561)
+LCA,soy_oil_kg_kg,U,0.67 / 0.94,BFVO,soybean oil factor: JRC proposed (eec 14.2 g/MJ) 0.67 to RED II-derived 0.94
+LCA,jatropha_oil_kg_kg,T,0.3 / 0.51 / 0.9,JCO,"Jatropha oil factor, job 10 range around Ndong et al. (2009)"
+LCA,K2CO3_kg_kg,T,0.34 / 0.593 / 1.23,CWVO BFVO JCO,"K2CO3 GHG, Oppon et al. (2024) value and range"
+LCA,H2SO4_kg_kg,U,0.062 / 0.2175,CWVO BFVO JCO,H2SO4 GHG: JRC proposed 0.062 to current 0.2175
+LCA,grid_gen_g_kWh,U,400 / 540,CWVO BFVO JCO,Ghana grid generation 469 g/kWh (Ember 2024) +/-15 %
+LCA,ship_intensity_factor,U,0.7 / 1.3,CWVO BFVO JCO,tanker and bulk-carrier energy use per t km (JRC) +/-30 %
+LCA,methanol_sea_km,U,5000 / 12000,CWVO BFVO JCO,"methanol source to Tema (Trinidad to Middle East), my range around 8,000"
+LCA,K2CO3_sea_km,U,10000 / 20000,CWVO BFVO JCO,"K2CO3 source to Tema, my range around 18,500"
+LCA,UCO_truck_km,U,50 / 300,CWVO,"waste-oil collection distance, my range around 100 km"
+LCA,residue_NOx_g_MJ,U,0.1 / 0.5,CWVO BFVO JCO,"residue boiler NOx, job 11 range"
+LCA,bg_emission_factor,LU,0.33 / 3,CWVO BFVO JCO,"background NOx/SO2 of chemicals, job 11 range factor"
+LCA,methanol_CED_MJ_kg,U,30 / 38,CWVO BFVO JCO,"methanol fossil CED, job 11 range"
+LCA,K2CO3_CED_MJ_kg,U,5 / 17,CWVO BFVO JCO,"K2CO3 fossil CED, job 11 range"
+LCA,jatropha_CED_MJ_kg,U,1 / 4,JCO,"Jatropha oil fossil CED, job 11 range"
+LCA,FracGASM,U,0.05 / 0.21,BFVO JCO,IPCC 2019 NH3 volatilisation from organic N (5 % to 21 %)
+LCA,FracLEACH,U,0 / 0.24,BFVO JCO,"IPCC 2019 N leaching, dry (0) to wet (0.24) climate"
+LCA,P_loss_kg_ha,U,0.2 / 2,BFVO JCO,"P loss to water, job 11 range"
+LCA,WWT_MCF,U,0 / 0.2,CWVO BFVO JCO,"wastewater methane correction factor, aerobic (0) to IPCC sensitivity 0.2"

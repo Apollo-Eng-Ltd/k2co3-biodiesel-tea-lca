@@ -1,0 +1,10 @@
+case,reference land use,el_g_per_MJ_FAME_alloc,RED_total_g_MJ,RED_saving_pct
+JCO,annual cropland,-135.65,-110.77,217.8
+JCO,grassland,-55.19,-30.3,132.2
+JCO,"grassland, severely degraded (eB)",-55.19,-59.3,163.1
+JCO,dry woodland 10-30 % canopy,-14.74,10.14,89.2
+JCO,scrubland,120.06,144.94,-54.2
+JCO,dry forest >30 % canopy (not RED II eligible),250.65,275.53,-193.1
+BFVO,existing cropland,0.0,36.24,61.5
+BFVO,pasture (grassland),86.95,123.19,-31.1
+BFVO,cerrado-type scrubland (Africa value as proxy),188.23,224.46,-138.8

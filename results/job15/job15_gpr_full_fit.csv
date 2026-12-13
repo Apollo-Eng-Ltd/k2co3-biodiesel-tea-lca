@@ -1,0 +1,27 @@
+set,output,kernel,fitted,insample_RMSE,range,sec
+veg_CWVO,MSP_USD_t,Matern32,"31.6**2 * Matern(length_scale=[172, 9.52, 301, 79.7, 64.9, 5.25], nu=1.5) + WhiteKernel(noise_level=0.0094)",1.1030660475531981,81.86787366867043,2.1
+veg_CWVO,FCI_MUSD,Matern52,"0.975**2 * Matern(length_scale=[4.51, 0.245, 1.43, 867, 2.8, 0.135], nu=2.5) + WhiteKernel(noise_level=0.1)",0.03111314235768908,0.49106907999999994,2.3
+veg_CWVO,COM_USD_t,Matern32,"31.6**2 * Matern(length_scale=[206, 14.8, 587, 83.9, 78.3, 8.44], nu=1.5) + WhiteKernel(noise_level=0.00234)",0.526325410438353,84.04577344018344,3.1
+veg_CWVO,RED_total_g_MJ,Matern32,"31.6**2 * Matern(length_scale=[18.6, 8.57, 311, 34.2, 69.9, 12], nu=1.5) + WhiteKernel(noise_level=1e-09)",1.8317323142214596e-09,0.6827801484955724,2.7
+veg_CWVO,gate_energy_g_MJ,Matern32,"31.6**2 * Matern(length_scale=[18.6, 8.56, 311, 34.2, 69.8, 12], nu=1.5) + WhiteKernel(noise_level=1e-09)",1.824797263656867e-09,0.6791156686100499,2.5
+veg_CWVO,CED_MJ_MJ,Matern32,"31.6**2 * Matern(length_scale=[17.4, 7.96, 301, 32, 72.5, 11.2], nu=1.5) + WhiteKernel(noise_level=1e-09)",2.390141845605013e-11,0.009745614004588093,2.4
+veg_CWVO,AP_mmol_MJ,Matern52,"31.6**2 * Matern(length_scale=[14.8, 6.8, 745, 29.1, 62.8, 8.8], nu=2.5) + WhiteKernel(noise_level=7.12e-05)",5.49846857149638e-06,0.004768488166423793,2.0
+veg_CWVO,EPm_mgN_MJ,Matern52,"30.3**2 * Matern(length_scale=[13.9, 6.38, 752, 27.4, 68.9, 8.35], nu=2.5) + WhiteKernel(noise_level=8.46e-05)",0.002886973335512601,2.253735473494295,2.9
+veg_CWVO,T1BOT_T_C,RBF,"6.16**2 * RBF(length_scale=[17.8, 2.35, 1e+03, 52.5, 1e+03, 1.16]) + WhiteKernel(noise_level=2.3e-08)",0.0013038259822342542,54.6409989,2.6
+veg_BFVO,MSP_USD_t,Matern32,"31.6**2 * Matern(length_scale=[169, 9.89, 323, 77.6, 69.2, 5.52], nu=1.5) + WhiteKernel(noise_level=0.00819)",1.0953988330064353,87.7442210912709,2.9
+veg_BFVO,FCI_MUSD,Matern52,"0.975**2 * Matern(length_scale=[4.51, 0.245, 1.43, 867, 2.8, 0.135], nu=2.5) + WhiteKernel(noise_level=0.1)",0.03111314235768908,0.49106907999999994,2.0
+veg_BFVO,COM_USD_t,Matern32,"31.6**2 * Matern(length_scale=[204, 15.1, 630, 78.5, 83.8, 8.88], nu=1.5) + WhiteKernel(noise_level=0.00199)",0.5122207718697698,89.87042247777913,2.6
+veg_BFVO,RED_total_g_MJ,Matern32,"31.6**2 * Matern(length_scale=[28.3, 12.5, 616, 50, 124, 18.2], nu=1.5) + WhiteKernel(noise_level=1e-09)",6.319815178356984e-09,1.2330305234419967,3.4
+veg_BFVO,gate_energy_g_MJ,Matern32,"31.6**2 * Matern(length_scale=[28.3, 12.5, 613, 49.9, 124, 18.2], nu=1.5) + WhiteKernel(noise_level=1e-09)",6.2857718491663195e-09,1.2293033780533342,3.1
+veg_BFVO,CED_MJ_MJ,Matern32,"31.6**2 * Matern(length_scale=[21, 9.48, 395, 38.3, 94, 13.5], nu=1.5) + WhiteKernel(noise_level=1e-09)",4.197035706956956e-11,0.012949068883259696,3.7
+veg_BFVO,AP_mmol_MJ,Matern52,"31.6**2 * Matern(length_scale=[18.8, 7.26, 1e+03, 28.1, 94.6, 10.9], nu=2.5) + WhiteKernel(noise_level=2.56e-05)",5.140487248654421e-06,0.007537331285500104,3.1
+veg_BFVO,EPm_mgN_MJ,Matern52,"23.9**2 * Matern(length_scale=[25.7, 6.68, 1e+03, 22.8, 169, 27.3], nu=2.5) + WhiteKernel(noise_level=9.99e-06)",0.003982043156356396,7.791303907100001,2.7
+jco,MSP_USD_t,RBF,"12**2 * RBF(length_scale=[4.34, 1.25, 1.98, 47.9, 7.06]) + WhiteKernel(noise_level=0.00105)",2.227918487557635,377.22282111644745,0.6
+jco,FCI_MUSD,Matern32,"1.03**2 * Matern(length_scale=[0.612, 0.467, 1.31, 1.38, 0.125], nu=1.5) + WhiteKernel(noise_level=2.51e-08)",6.096051241232343e-09,0.44916722000000053,0.8
+jco,COM_USD_t,Matern52,"31.6**2 * Matern(length_scale=[13, 4.84, 8.29, 163, 31.3], nu=2.5) + WhiteKernel(noise_level=0.000273)",0.9113567036566947,362.3821889977187,1.0
+jco,RED_total_g_MJ,RBF,"31.6**2 * RBF(length_scale=[6.34, 0.882, 2.63, 72.9, 345]) + WhiteKernel(noise_level=1.54e-06)",0.0008828521601834856,5.415808203037233,1.2
+jco,gate_energy_g_MJ,RBF,"31.6**2 * RBF(length_scale=[6.32, 0.882, 2.63, 72.7, 346]) + WhiteKernel(noise_level=1.54e-06)",0.0008797176450470476,5.393340840317904,1.3
+jco,CED_MJ_MJ,RBF,"31.6**2 * RBF(length_scale=[6.73, 0.894, 2.56, 36, 344]) + WhiteKernel(noise_level=1.92e-06)",4.673292062709812e-06,0.027373997773338682,1.3
+jco,AP_mmol_MJ,RBF,"26**2 * RBF(length_scale=[5.48, 0.83, 2.63, 1e+03, 323]) + WhiteKernel(noise_level=1.88e-06)",0.00011621271092448418,0.5814882182402001,0.7
+jco,EPm_mgN_MJ,RBF,"26.3**2 * RBF(length_scale=[5.51, 0.832, 2.64, 1e+03, 326]) + WhiteKernel(noise_level=1.88e-06)",0.04278607586639216,213.90362337659997,0.8
+jco,T1BOT_T_C,RBF,"12.8**2 * RBF(length_scale=[16.3, 1.82, 4.79, 1e+03, 1.98]) + WhiteKernel(noise_level=1.46e-06)",0.008594699741156063,42.417615999999995,0.9

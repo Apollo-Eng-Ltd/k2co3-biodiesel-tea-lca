@@ -1,0 +1,46 @@
+case,scenario,CED_WtG_energy_per_MJ,AP_WtG_energy_per_MJ,EPm_WtG_energy_per_MJ,EPf_WtG_energy_per_MJ,WC_WtG_energy_per_MJ
+CWVO,base,0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,marine EP: NOx CF 0.039 (ReCiPe 2008),0.1492,7.924e-05,3.458e-06,0.0,1.275e-05
+CWVO,"N leaching 0 (dry climate, Jatropha only)",0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,NH3 from cake 5 % (worked in),0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,P loss to water high (2 kg/ha),0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,P loss to water low (0.2 kg/ha),0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,residue boiler NOx 500 g/GJ,0.1492,8.389e-05,3.694e-05,0.0,1.275e-05
+CWVO,chemical background emissions x3,0.1492,8.571e-05,3.733e-05,0.0,1.275e-05
+CWVO,methanol CED 38 MJ/kg,0.1655,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,methanol CED 30 MJ/kg,0.1418,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,K2CO3 CED 17 MJ/kg,0.1513,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,Akosombo reservoir evaporation counted,0.1492,7.924e-05,3.449e-05,0.0,0.0006192
+CWVO,acid-waste SO2 scrubbing 90 %,0.1492,7.924e-05,3.449e-05,0.0,1.275e-05
+CWVO,allocation: economic (gate only),0.1499,7.933e-05,3.453e-05,0.0,1.283e-05
+CWVO,allocation: none (gate only),0.1541,7.989e-05,3.479e-05,0.0,1.333e-05
+BFVO,base,0.3084,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,marine EP: NOx CF 0.039 (ReCiPe 2008),0.3084,0.0001831,0.0002013,7.293e-06,1.764e-05
+BFVO,"N leaching 0 (dry climate, Jatropha only)",0.3084,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,NH3 from cake 5 % (worked in),0.3084,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,P loss to water high (2 kg/ha),0.3084,0.0001831,0.0002428,2.917e-05,1.764e-05
+BFVO,P loss to water low (0.2 kg/ha),0.3084,0.0001831,0.0002428,2.917e-06,1.764e-05
+BFVO,residue boiler NOx 500 g/GJ,0.3084,0.0001871,0.0002449,7.293e-06,1.764e-05
+BFVO,chemical background emissions x3,0.3084,0.0001895,0.0002456,7.293e-06,1.764e-05
+BFVO,methanol CED 38 MJ/kg,0.3246,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,methanol CED 30 MJ/kg,0.301,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,K2CO3 CED 17 MJ/kg,0.3104,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,Akosombo reservoir evaporation counted,0.3084,0.0001831,0.0002428,7.293e-06,0.0005968
+BFVO,acid-waste SO2 scrubbing 90 %,0.3084,0.0001831,0.0002428,7.293e-06,1.764e-05
+BFVO,allocation: economic (gate only),0.3102,0.0001839,0.0002442,7.341e-06,1.775e-05
+BFVO,allocation: none (gate only),0.3206,0.0001885,0.0002525,7.625e-06,1.844e-05
+JCO,base,0.2072,0.001664,0.0005999,1.15e-05,2.355e-05
+JCO,marine EP: NOx CF 0.039 (ReCiPe 2008),0.2072,0.001664,0.0005661,1.15e-05,2.355e-05
+JCO,"N leaching 0 (dry climate, Jatropha only)",0.2072,0.001664,8.665e-05,1.15e-05,2.355e-05
+JCO,NH3 from cake 5 % (worked in),0.2072,0.000529,0.0005653,1.15e-05,2.355e-05
+JCO,P loss to water high (2 kg/ha),0.2072,0.001664,0.0005999,4.599e-05,2.355e-05
+JCO,P loss to water low (0.2 kg/ha),0.2072,0.001664,0.0005999,4.599e-06,2.355e-05
+JCO,residue boiler NOx 500 g/GJ,0.2072,0.001681,0.0006092,1.15e-05,2.355e-05
+JCO,chemical background emissions x3,0.2072,0.001672,0.0006029,1.15e-05,2.355e-05
+JCO,methanol CED 38 MJ/kg,0.2246,0.001664,0.0005999,1.15e-05,2.355e-05
+JCO,methanol CED 30 MJ/kg,0.1993,0.001664,0.0005999,1.15e-05,2.355e-05
+JCO,K2CO3 CED 17 MJ/kg,0.2098,0.001664,0.0005999,1.15e-05,2.355e-05
+JCO,Akosombo reservoir evaporation counted,0.2072,0.001664,0.0005999,1.15e-05,0.00106
+JCO,acid-waste SO2 scrubbing 90 %,0.2072,0.001676,0.0005999,1.15e-05,2.355e-05
+JCO,allocation: economic (gate only),0.208,0.001671,0.0006026,1.155e-05,2.366e-05
+JCO,allocation: none (gate only),0.2143,0.001732,0.0006244,1.199e-05,2.455e-05

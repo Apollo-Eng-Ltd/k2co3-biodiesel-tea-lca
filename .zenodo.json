@@ -1,0 +1,57 @@
+{
+  "upload_type": "software",
+  "title": "Unsupported K2CO3 biodiesel: techno-economic and life cycle optimisation (models, data and scripts)",
+  "description": "Aspen Plus V11 input and backup files, Python scripts and results for the techno-economic and life cycle assessment, Gaussian process surrogate optimisation (NSGA-II) and Monte Carlo and Sobol uncertainty analysis of biodiesel production with unsupported K2CO3 from waste, fresh and Jatropha oils in Ghana. Code under the MIT licence; data, results and figures under CC BY 4.0 (see LICENSE-DATA).",
+  "creators": [
+    {
+      "name": "Mensah, Joseph Mawulorm",
+      "affiliation": "Kwame Nkrumah University of Science and Technology"
+    },
+    {
+      "name": "Boakye, Patrick",
+      "affiliation": "Kwame Nkrumah University of Science and Technology"
+    },
+    {
+      "name": "Boadi, David"
+    },
+    {
+      "name": "Kornyo, Oliver"
+    },
+    {
+      "name": "Ohemeng-Boahen, Godfred"
+    },
+    {
+      "name": "Boakye, Clement"
+    },
+    {
+      "name": "Obeng-Yeboah, Gabriel"
+    },
+    {
+      "name": "Ampomah, William"
+    },
+    {
+      "name": "Mensah, Patrick F."
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "biodiesel",
+    "potassium carbonate",
+    "techno-economic analysis",
+    "life cycle assessment",
+    "surrogate optimisation",
+    "NSGA-II",
+    "Aspen Plus",
+    "Ghana"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Apollo-Eng-Ltd/k2co3-biodiesel-tea-lca",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

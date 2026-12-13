@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the paper and this archive."
 title: "Unsupported K2CO3 biodiesel: techno-economic and life cycle optimisation (models, data and scripts)"
 version: 1.0.0
-date-released: 2026-12-14
+doi: 10.5281/zenodo.25169345
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25169345
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25169346
+    description: "Version 1.0.0"
+date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/Apollo-Eng-Ltd/k2co3-biodiesel-tea-lca"
 keywords:

@@ -1,5 +1,7 @@
 # Unsupported K₂CO₃ biodiesel: techno-economic and life cycle optimisation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169345.svg)](https://doi.org/10.5281/zenodo.25169345)
+
 Process models, cost and life cycle models, surrogate models, optimisation and uncertainty analysis behind the paper:
 
 > Mensah, J.M., Boakye, P., Boadi, D., Kornyo, O., Ohemeng-Boahen, G., Boakye, C., Obeng-Yeboah, G., Ampomah, W., Mensah, P.F. Techno-economic and life cycle optimisation of biodiesel production with unsupported K₂CO₃ from waste, fresh and Jatropha oils in Ghana. Manuscript for *Journal of Cleaner Production* (citation and DOI to be added on publication).
@@ -100,7 +102,11 @@ Code: MIT licence (`LICENSE`). Data, results and figures: Creative Commons Attri
 
 ## How to cite
 
-Please cite the paper above and this archive (see `CITATION.cff`; the Zenodo DOI is added on release).
+Please cite the paper above and this archive:
+
+> Mensah, J.M., Boakye, P., Boadi, D., Kornyo, O., Ohemeng-Boahen, G., Boakye, C., Obeng-Yeboah, G., Ampomah, W., Mensah, P.F., 2026. Unsupported K2CO3 biodiesel: techno-economic and life cycle optimisation (models, data and scripts), version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25169346
+
+The DOI 10.5281/zenodo.25169345 always resolves to the latest version.
 
 ## Contact
 
